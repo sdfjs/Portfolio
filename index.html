@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-nn="Andrii Popov — root@andrii" data-ru="Andrii Popov — root@andrii">Andrii Popov — root@andrii</title>
+<meta name="description" content="Andrii Popov: IMA student in Bømlo, Norway, on the way to IT security. Projects, security log, skills, CV and contact." data-nn-content="Andrii Popov: IMA-elev på Bømlo på veg mot IT-tryggleik. Prosjekt, tryggleikslogg, ferdigheiter, CV og kontakt." data-ru-content="Andrii Popov: ученик IMA в Бёмло, Норвегия, на пути в IT-безопасность. Проекты, журнал безопасности, навыки, CV и контакты.">
+<meta name="theme-color" content="#0a0e0a">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<!-- link preview (Messenger, Teams, email, LinkedIn) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Andrii Popov — root@andrii">
+<meta property="og:description" content="Andrii Popov: IMA student in Bømlo, Norway, on the way to IT security. Projects, security log, skills, CV and contact.">
+<meta property="og:url" content="https://sdfjs.github.io/">
+<meta property="og:image" content="https://sdfjs.github.io/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/jetbrains-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/room.css">
+</head>
+<body class="has-room">
+<!-- psst... hackers know a famous cheat code: up up down down left right left right b a -->
+
+<!-- CAMERA + ROOM. The start page is shown on the monitor in the room. -->
+<div class="cam" id="cam">
+  <div class="scene" id="scene">
+  <svg viewBox="0 0 1600 900" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="wallL" x1="0" x2="1"><stop offset="0" stop-color="#0b0f19"/><stop offset="1" stop-color="#0e1320"/></linearGradient>
+        <linearGradient id="wallR" x1="0" x2="1"><stop offset="0" stop-color="#090c14"/><stop offset="1" stop-color="#06080e"/></linearGradient>
+        <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#080a10"/><stop offset="1" stop-color="#040508"/></linearGradient>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1730"/><stop offset="1" stop-color="#1a2a4c"/></linearGradient>
+        <radialGradient id="moonHalo"><stop offset="0" stop-color="#dfe8ff" stop-opacity=".55"/><stop offset="1" stop-color="#dfe8ff" stop-opacity="0"/></radialGradient>
+        <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9c8ee" stop-opacity=".16"/><stop offset="1" stop-color="#b9c8ee" stop-opacity=".02"/></linearGradient>
+        <radialGradient id="green" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#39ff14" stop-opacity=".28"/><stop offset="1" stop-color="#39ff14" stop-opacity="0"/></radialGradient>
+        <clipPath id="win"><rect x="230" y="150" width="330" height="330"/></clipPath>
+      </defs>
+
+      <!-- walls & floor (corner at x=1120) -->
+      <polygon points="0,0 1120,0 1120,640 0,730" fill="url(#wallL)"/>
+      <polygon points="1120,0 1600,0 1600,820 1120,640" fill="url(#wallR)"/>
+      <polygon points="0,730 1120,640 1600,820 1600,900 0,900" fill="url(#floor)"/>
+      <line x1="1120" y1="0" x2="1120" y2="640" stroke="#04060a" stroke-width="3"/>
+      <!-- skirting -->
+      <polygon points="0,718 1120,630 1120,640 0,730" fill="#070a11"/>
+
+      <!-- window: night sky, moon, stars -->
+      <rect x="216" y="136" width="358" height="358" fill="#05070c"/>
+      <g clip-path="url(#win)">
+        <rect x="230" y="150" width="330" height="330" fill="url(#sky)"/>
+        <g fill="#dfe8ff">
+          <circle class="star" cx="270" cy="190" r="1.6"/><circle class="star" cx="330" cy="300" r="1.2"/>
+          <circle class="star" cx="520" cy="200" r="1.4"/><circle class="star" cx="500" cy="410" r="1.1"/>
+          <circle class="star" cx="300" cy="420" r="1.5"/><circle class="star" cx="380" cy="180" r="1"/>
+          <circle class="star" cx="545" cy="330" r="1.3"/><circle class="star" cx="260" cy="350" r="1"/>
+        </g>
+        <circle class="moonglow" cx="445" cy="255" r="110" fill="url(#moonHalo)"/>
+        <circle cx="445" cy="255" r="44" fill="#e9efff"/>
+        <circle cx="430" cy="244" r="9" fill="#cdd7f0"/><circle cx="458" cy="270" r="6" fill="#cdd7f0"/><circle cx="452" cy="238" r="4" fill="#cdd7f0"/>
+        <!-- distant hills of Bømlo -->
+        <path d="M230 440 Q300 410 360 430 T480 420 T560 432 V480 H230Z" fill="#070b16"/>
+      </g>
+      <!-- window frame -->
+      <g fill="#141a28">
+        <rect x="216" y="136" width="358" height="14"/><rect x="216" y="480" width="358" height="14"/>
+        <rect x="216" y="136" width="14" height="358"/><rect x="560" y="136" width="14" height="358"/>
+        <rect x="388" y="136" width="14" height="358"/><rect x="216" y="308" width="358" height="10"/>
+      </g>
+      <rect x="200" y="494" width="390" height="14" fill="#161c2b"/>
+
+      <!-- moonlight beam and light patch on the floor -->
+      <polygon points="230,150 560,150 900,860 420,880" fill="url(#beam)"/>
+      <polygon points="420,800 760,780 880,860 470,885" fill="#b9c8ee" opacity=".06"/>
+
+      <!-- shelf with books on the right wall -->
+      <polygon points="1240,250 1520,290 1520,300 1240,262" fill="#141a26"/>
+      <g fill="#10151f"><rect x="1260" y="205" width="16" height="50"/><rect x="1280" y="198" width="14" height="58"/><rect x="1298" y="214" width="20" height="44"/><rect x="1360" y="226" width="40" height="36"/></g>
+
+      <!-- green glow from the monitor (fades in when the PC turns on) -->
+      <g class="pcglow">
+        <ellipse cx="1195" cy="470" rx="420" ry="300" fill="url(#green)"/>
+      </g>
+
+      <!-- desk in the corner -->
+      <polygon points="930,580 1120,560 1460,610 1260,650" fill="#1a1d24"/>
+      <polygon points="930,580 1260,650 1260,664 930,594" fill="#12141a"/>
+      <polygon points="1260,650 1460,610 1460,622 1260,664" fill="#0d0f14"/>
+      <rect x="944" y="594" width="12" height="150" fill="#0f1116"/>
+      <rect x="1246" y="664" width="14" height="170" fill="#0f1116"/>
+      <rect x="1440" y="622" width="12" height="150" fill="#0c0e12"/>
+
+      <!-- monitor (screen area is the HTML .screen on top: x1090 y405 w210 h130) -->
+      <rect x="1080" y="395" width="230" height="152" rx="8" fill="#16181d" stroke="#22252c"/>
+      <rect x="1088" y="403" width="214" height="134" fill="#000"/>
+      <rect x="1186" y="547" width="18" height="26" fill="#121419"/>
+      <ellipse cx="1195" cy="578" rx="42" ry="7" fill="#121419"/>
+      <circle class="pcled" cx="1298" cy="542" r="2.2"/>
+
+      <!-- PC tower -->
+      <polygon points="1330,470 1395,478 1395,618 1330,606" fill="#14161c"/>
+      <polygon points="1395,478 1420,474 1420,612 1395,618" fill="#0e1015"/>
+      <rect x="1340" y="490" width="44" height="3" fill="#20242c"/>
+      <rect x="1340" y="498" width="44" height="3" fill="#20242c"/>
+      <circle class="pcled" cx="1362" cy="520" r="3"/>
+
+      <!-- keyboard, mouse, mug -->
+      <polygon points="1110,590 1250,598 1240,614 1096,604" fill="#101217" stroke="#1d2027"/>
+      <ellipse cx="1280" cy="606" rx="9" ry="6" fill="#101217" stroke="#1d2027"/>
+      <rect x="1408" y="578" width="20" height="24" rx="3" fill="#13161c"/><path d="M1428 584 h5 a6 6 0 0 1 0 12 h-5" fill="none" stroke="#13161c" stroke-width="3"/>
+
+      <!-- BLACK CAT sitting on the desk -->
+      <g class="cat">
+        <g class="tail"><path d="M1040 590 C1075 588 1080 560 1066 540 C1058 528 1066 518 1074 522" fill="none" stroke="#030305" stroke-width="9" stroke-linecap="round"/></g>
+        <path d="M992 594 C980 560 990 528 1012 520 C1034 528 1046 560 1036 594 Z" fill="#030305"/>
+        <ellipse cx="1014" cy="594" rx="27" ry="5" fill="#030305"/>
+        <circle cx="1014" cy="508" r="21" fill="#030305"/>
+        <path d="M995 500 L996 476 L1010 492 Z M1033 500 L1032 476 L1018 492 Z" fill="#030305"/>
+        <!-- moonlight rim on the left side -->
+        <path d="M994 590 C984 560 992 532 1010 522" fill="none" stroke="#3a4668" stroke-width="1.5" opacity=".7"/>
+        <path d="M995 500 L996 478 L1006 490" fill="none" stroke="#3a4668" stroke-width="1.2" opacity=".7"/>
+        <g class="eyes">
+          <ellipse cx="1006" cy="507" rx="4.2" ry="3.6" fill="#39ff14"/>
+          <ellipse cx="1022" cy="507" rx="4.2" ry="3.6" fill="#39ff14"/>
+          <rect x="1005.3" y="504" width="1.4" height="6" rx=".7" fill="#020302"/>
+          <rect x="1021.3" y="504" width="1.4" height="6" rx=".7" fill="#020302"/>
+        </g>
+        <circle cx="1006" cy="507" r="9" fill="#39ff14" opacity=".12"/>
+        <circle cx="1022" cy="507" r="9" fill="#39ff14" opacity=".12"/>
+      </g>
+
+      <!-- chair silhouette -->
+      <path d="M1120 640 q50 -8 100 0 l-6 120 q-44 8 -88 0z" fill="#07080c"/>
+      <rect x="1166" y="760" width="8" height="70" fill="#07080c"/>
+      <ellipse cx="1170" cy="836" rx="70" ry="10" fill="#06070a"/>
+    </svg>
+
+    <!-- the PC screen (real HTML on top of the drawn monitor) -->
+    <div class="screen" id="screen">
+      <div class="inner" id="inner">
+        <div class="crt" id="crt" aria-hidden="true"><i></i></div>
+        <div class="idle" id="idle" aria-hidden="true"><span class="cursor"></span></div>
+        <div id="boot" aria-hidden="true">
+          <div id="bootLines"></div>
+          <div class="granted" id="granted"><b>ACCESS GRANTED</b></div>
+        </div>
+
+        <!-- ================= START PAGE ================= -->
+        <div id="site">
+          <a class="skip-link" href="#main" data-nn="Hopp til innhaldet" data-ru="Перейти к содержимому">Skip to content</a>
+          <header class="site-header">
+            <div class="wrap">
+              <a class="logo" href="index.html">root@andrii:~$</a>
+              <nav class="site-nav" aria-label="Main">
+                <ul>
+                  <li><a href="index.html" aria-current="page">~/home</a></li>
+                  <li><a href="about.html">~/about</a></li>
+                  <li><a href="projects.html">~/projects</a></li>
+                  <li><a href="design.html">~/design</a></li>
+                  <li><a href="security.html">~/security</a></li>
+                  <li><a href="skills.html">~/skills</a></li>
+                  <li><a href="cv.html">~/cv</a></li>
+                  <li><a href="contact.html">~/contact</a></li>
+                  <li><button class="room-btn" id="roomBtn" type="button" aria-label="Back to the room" data-nn-aria="Tilbake til rommet" data-ru-aria="Назад в комнату" data-nn="[ rommet ]" data-ru="[ комната ]">[ room ]</button></li>
+                  <li><select class="lang-select" data-lang-select aria-label="Language / Språk / Язык">
+                    <option value="en" lang="en" title="English">EN</option>
+                    <option value="nn" lang="nn" title="Nynorsk">NN</option>
+                    <option value="ru" lang="ru" title="Русский">RU</option>
+                  </select></li>
+                </ul>
+              </nav>
+            </div>
+          </header>
+
+          <main id="main" class="wrap">
+            <section class="hero" aria-labelledby="t-name">
+              <p class="prompt"><b>$</b> whoami</p>
+              <h1 id="t-name" class="name" data-text="Andrii Popov">Andrii Popov</h1>
+              <p class="typed"><span data-type="IMA student | Future IT security specialist | Bømlo, Norway" data-type-nn="IMA-elev | Framtidig IT-tryggleiksspesialist | Bømlo, Noreg" data-type-ru="Ученик IMA | Будущий специалист по IT-безопасности | Бёмло, Норвегия">IMA student | Future IT security specialist | Bømlo, Norway</span><span class="cursor" aria-hidden="true"></span></p>
+              <div class="btns">
+                <a class="btn" href="projects.html" data-nn="[ Sjå prosjekta ]" data-ru="[ Смотреть проекты ]">[ View projects ]</a>
+                <a class="btn alt" href="contact.html" data-nn="[ Kontakt ]" data-ru="[ Контакты ]">[ Contact ]</a>
+              </div>
+            </section>
+
+            <section aria-labelledby="t-ls">
+              <h2 id="t-ls" class="cmd">ls ~</h2>
+              <div class="term">
+                <div class="term-bar"><i></i><i></i><i></i><span>root@andrii:~</span></div>
+                <div class="term-body">
+                  <ul class="dir">
+                    <li><a href="about.html"><span class="file">about.txt</span><span class="desc" data-nn="Kven eg er og vegen min mot IT-tryggleik" data-ru="Кто я и мой путь в IT-безопасность">Who I am and my path to IT security</span></a></li>
+                    <li><a href="projects.html"><span class="file">projects/</span><span class="desc" data-nn="Spel eg har laga" data-ru="Игры, которые я сделал">Games I've built</span></a></li>
+                    <li><a href="design.html"><span class="file">design/</span><span class="desc" data-nn="Grafisk design: bokomslag, plakat, profil, foto" data-ru="Графический дизайн: обложка, плакат, айдентика, фото">Graphic design: book cover, poster, branding, photo</span></a></li>
+                    <li><a href="security.html"><span class="file">security.log</span><span class="desc" data-nn="Det eg lærer om nettverk, Linux og tryggleik" data-ru="Что я узнаю о сетях, Linux и безопасности">What I learn about networks, Linux and security</span></a></li>
+                    <li><a href="skills.html"><span class="file">skills.sh</span><span class="desc" data-nn="Kva eg kan, og etikken min som hackar" data-ru="Что я умею и моя хакерская этика">What I can do, and my ethics as a hacker</span></a></li>
+                    <li><a href="cv.html"><span class="file">cv.pdf</span><span class="desc" data-nn="CV-en min, klar til nedlasting" data-ru="Моё CV, готово к скачиванию">My CV, ready to download</span></a></li>
+                    <li><a href="contact.html"><span class="file">contact.sh</span><span class="desc" data-nn="Ta kontakt om læreplass" data-ru="Связаться по поводу ученичества">Get in touch about an apprenticeship</span></a></li>
+                  </ul>
+                </div>
+              </div>
+            </section>
+
+            <section aria-labelledby="t-shell">
+              <h2 id="t-shell" class="cmd">./terminal</h2>
+              <div class="term shell">
+                <div class="term-bar"><i></i><i></i><i></i><span>root@andrii:~ (interactive)</span></div>
+                <div class="term-body">
+                  <div class="shell-out" id="shellOut" aria-live="polite"></div>
+                  <form class="shell-form" id="shellForm" autocomplete="off">
+                    <label for="shellIn">andrii@portfolio:~$</label>
+                    <input id="shellIn" spellcheck="false" autocapitalize="off" aria-describedby="shellHint">
+                  </form>
+                  <p class="shell-hint" id="shellHint" data-nn="Skriv &lt;b&gt;help&lt;/b&gt; og trykk Enter. Prøv &lt;b&gt;ls&lt;/b&gt;, &lt;b&gt;whoami&lt;/b&gt; eller &lt;b&gt;cd projects&lt;/b&gt;." data-ru="Набери &lt;b&gt;help&lt;/b&gt; и нажми Enter. Попробуй &lt;b&gt;ls&lt;/b&gt;, &lt;b&gt;whoami&lt;/b&gt; или &lt;b&gt;cd projects&lt;/b&gt;.">Type <b>help</b> and press Enter. Try <b>ls</b>, <b>whoami</b> or <b>cd projects</b>.</p>
+                </div>
+              </div>
+            </section>
+          </main>
+
+          <footer class="site-footer">
+            <div class="wrap">
+              <span data-nn="[ økt avslutta ] &amp;copy; 2026 Andrii Popov" data-ru="[ сеанс завершён ] &amp;copy; 2026 Andrii Popov">[ session closed ] &copy; 2026 Andrii Popov</span>
+              <a href="https://github.com/sdfjs">github.com/sdfjs</a>
+            </div>
+          </footer>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<p class="caption" aria-hidden="true">Bremnes, Bømlo. 02:47</p>
+<p class="hint" aria-hidden="true" data-nn="Klikk på skjermen for å setje deg" data-ru="Нажми на экран, чтобы сесть за компьютер">Click the screen to sit down</p>
+<button class="skip" id="skip" type="button" data-nn="Hopp over intro [Enter]" data-ru="Пропустить интро [Enter]">Skip intro [Enter]</button>
+
+<script src="js/room.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/terminal.js" defer></script>
+</body>
+</html>

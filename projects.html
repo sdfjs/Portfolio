@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-nn="Prosjekt — Andrii Popov" data-ru="Проекты — Andrii Popov">Projects — Andrii Popov</title>
+<meta name="description" content="Programming projects by Andrii Popov: games in JavaScript, HTML and CSS." data-nn-content="Programmeringsprosjekt av Andrii Popov: spel i JavaScript, HTML og CSS." data-ru-content="Проекты Andrii Popov по программированию: игры на JavaScript, HTML и CSS.">
+<meta name="theme-color" content="#0a0e0a">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<!-- link preview (Messenger, Teams, email, LinkedIn) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Projects — Andrii Popov">
+<meta property="og:description" content="Programming projects by Andrii Popov: games in JavaScript, HTML and CSS.">
+<meta property="og:url" content="https://sdfjs.github.io/projects.html">
+<meta property="og:image" content="https://sdfjs.github.io/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/jetbrains-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/projects.css">
+</head>
+<body>
+<a class="skip-link" href="#main" data-nn="Hopp til innhaldet" data-ru="Перейти к содержимому">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html">root@andrii:~$</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">~/home</a></li>
+        <li><a href="about.html">~/about</a></li>
+        <li><a href="projects.html" aria-current="page">~/projects</a></li>
+        <li><a href="design.html">~/design</a></li>
+        <li><a href="security.html">~/security</a></li>
+        <li><a href="skills.html">~/skills</a></li>
+        <li><a href="cv.html">~/cv</a></li>
+        <li><a href="contact.html">~/contact</a></li>
+        <li><select class="lang-select" data-lang-select aria-label="Language / Språk / Язык">
+          <option value="en" lang="en" title="English">EN</option>
+          <option value="nn" lang="nn" title="Nynorsk">NN</option>
+          <option value="ru" lang="ru" title="Русский">RU</option>
+        </select></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <section class="page-title" aria-labelledby="t-projects">
+    <p class="prompt"><b>$</b> cd ~/projects</p>
+    <h1 id="t-projects" class="cmd">ls ./projects</h1>
+    <p class="lead" data-nn="Spel eg har laga på skulen og på eiga hand. Filtrer etter type, og les korleis eg laga kvart av dei." data-ru="Игры, которые я сделал в школе и сам. Выбери тип и прочитай, как я делал каждый проект.">Games I've built at school and on my own. Filter by type, then read how I made each one.</p>
+    <div class="filters" role="group" aria-label="Filter">
+      <button type="button" data-filter="all" aria-pressed="true" data-nn="Alle" data-ru="Все">All</button>
+      <button type="button" data-filter="personal" aria-pressed="false" data-nn="Personleg" data-ru="Личные">Personal</button>
+      <button type="button" data-filter="school" aria-pressed="false" data-nn="Skule" data-ru="Школьные">School</button>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <ul class="projects" id="filterList">
+      <li data-kind="personal">
+        <article class="term">
+          <div class="term-bar"><i></i><i></i><i></i><span>~/projects/tetris</span></div>
+          <div class="term-body">
+            <h2>Tetris</h2>
+            <p class="kind" data-nn="personleg" data-ru="личный">personal</p>
+            <p data-nn="Ein Tetris-klone eg skreiv frå botnen av i JavaScript. Laga som eit eige spel, slik at alle kan spele det på nettet." data-ru="Клон тетриса, который я написал с нуля на JavaScript. Сделан как отдельная игра, чтобы в неё мог сыграть любой онлайн.">A Tetris clone I wrote from scratch in JavaScript. Built as a standalone game so anyone can play it online.</p>
+            <ul class="tags"><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+            <p class="plinks"><a href="project-tetris.html" data-nn="[ les meir ]" data-ru="[ подробнее ]">[ read more ]</a><a href="https://github.com/sdfjs/tetris">[ code ]</a><a href="https://sdfjs.github.io/tetris/">[ live ]</a></p>
+          </div>
+        </article>
+      </li>
+      <li data-kind="school">
+        <article class="term">
+          <div class="term-bar"><i></i><i></i><i></i><span>~/projects/sjelsteinen</span></div>
+          <div class="term-body">
+            <h2>Sjelsteinen: det episke eventyret</h2>
+            <p class="kind" data-nn="skule" data-ru="школьный">school</p>
+            <p data-nn="Eit interaktivt forteljingsspel der du vel magikar, bogeskyttar eller sverdkjempar. Vala dine endrar kva som skjer seinare, og historia er skriven på nynorsk." data-ru="Интерактивная игра-история, где ты выбираешь мага, лучника или мечника. Твои решения меняют то, что произойдёт дальше, а история написана на нюношке.">An interactive story game where you choose a mage, archer or swordsman. Your choices change what happens later, and the story is written in Nynorsk.</p>
+            <ul class="tags"><li>JavaScript</li><li>HTML/CSS</li><li>GitHub Pages</li></ul>
+            <p class="plinks"><a href="project-sjelsteinen.html" data-nn="[ les meir ]" data-ru="[ подробнее ]">[ read more ]</a><a href="https://github.com/sdfjs/Sjelsteinen">[ code ]</a><a href="https://sdfjs.github.io/Sjelsteinen/">[ live ]</a></p>
+          </div>
+        </article>
+      </li>
+    </ul>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span data-nn="[ økt avslutta ] &amp;copy; 2026 Andrii Popov" data-ru="[ сеанс завершён ] &amp;copy; 2026 Andrii Popov">[ session closed ] &copy; 2026 Andrii Popov</span>
+    <a href="https://github.com/sdfjs">github.com/sdfjs</a>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

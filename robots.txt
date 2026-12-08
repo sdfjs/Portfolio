@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /secret.html
+# Nice, you checked robots.txt. It is public, so never hide secrets here.
+# FLAG{robots_txt_tells_secrets}

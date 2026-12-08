@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-nn="Tetris — Andrii Popov" data-ru="Tetris — Andrii Popov">Tetris — Andrii Popov</title>
+<meta name="description" content="A Tetris clone I wrote from scratch in JavaScript. Built as a standalone game so anyone can play it online." data-nn-content="Ein Tetris-klone eg skreiv frå botnen av i JavaScript. Laga som eit eige spel, slik at alle kan spele det på nettet." data-ru-content="Клон тетриса, который я написал с нуля на JavaScript. Сделан как отдельная игра, чтобы в неё мог сыграть любой онлайн.">
+<meta name="theme-color" content="#0a0e0a">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<!-- link preview (Messenger, Teams, email, LinkedIn) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tetris — Andrii Popov">
+<meta property="og:description" content="A Tetris clone I wrote from scratch in JavaScript. Built as a standalone game so anyone can play it online.">
+<meta property="og:url" content="https://sdfjs.github.io/project-tetris.html">
+<meta property="og:image" content="https://sdfjs.github.io/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/jetbrains-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/project.css">
+</head>
+<body>
+<a class="skip-link" href="#main" data-nn="Hopp til innhaldet" data-ru="Перейти к содержимому">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html">root@andrii:~$</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">~/home</a></li>
+        <li><a href="about.html">~/about</a></li>
+        <li><a href="projects.html" aria-current="page">~/projects</a></li>
+        <li><a href="design.html">~/design</a></li>
+        <li><a href="security.html">~/security</a></li>
+        <li><a href="skills.html">~/skills</a></li>
+        <li><a href="cv.html">~/cv</a></li>
+        <li><a href="contact.html">~/contact</a></li>
+        <li><select class="lang-select" data-lang-select aria-label="Language / Språk / Язык">
+          <option value="en" lang="en" title="English">EN</option>
+          <option value="nn" lang="nn" title="Nynorsk">NN</option>
+          <option value="ru" lang="ru" title="Русский">RU</option>
+        </select></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <section class="page-title" aria-labelledby="t-proj">
+    <p class="crumb"><a href="projects.html">~/projects</a> / tetris</p>
+    <h1 id="t-proj" class="cmd">cat tetris.md</h1>
+    <div class="case">
+    <div class="term">
+      <div class="term-bar"><i></i><i></i><i></i><span>~/projects/tetris</span></div>
+      <div class="term-body">
+        <h2 class="proj-title">Tetris</h2>
+        <dl class="meta">
+          <dt data-nn="type" data-ru="тип">type</dt><dd data-nn="personleg" data-ru="личный">personal</dd>
+          <dt data-nn="teknologi" data-ru="технологии">tech</dt><dd><ul class="tags"><li>JavaScript</li><li>HTML</li><li>CSS</li></ul></dd>
+        </dl>
+      </div>
+    </div>
+    <div class="term">
+      <div class="term-bar"><i></i><i></i><i></i><span>01_task.txt</span></div>
+      <div class="term-body">
+        <h2 data-nn="Oppgåva" data-ru="Задача">The task</h2>
+        <p data-nn="Lage eit heilt, spelbart spel i nettlesaren utan spelmotor eller bibliotek, og publisere det slik at andre kan spele det." data-ru="Сделать полноценную игру в браузере без игрового движка и библиотек и опубликовать её, чтобы в неё могли играть другие.">Build a complete, playable game in the browser without a game engine or library, and publish it so other people can play it.</p>
+      </div>
+    </div>
+    <div class="term">
+      <div class="term-bar"><i></i><i></i><i></i><span>02_what_i_did.txt</span></div>
+      <div class="term-body">
+        <h2 data-nn="Kva eg gjorde" data-ru="Что я сделал">What I did</h2>
+        <ul>
+            <li data-nn="Teikna brettet og brikkene med JavaScript" data-ru="Нарисовал поле и фигуры с помощью JavaScript">Drew the board and the pieces with JavaScript</li>
+            <li data-nn="Fekk brikkene til å falle, flytte seg og rotere med tastaturet" data-ru="Сделал так, чтобы фигуры падали, двигались и вращались с клавиатуры">Made the pieces fall, move and rotate with the keyboard</li>
+            <li data-nn="Sjekka kollisjonar slik at brikkene stoppar ved veggane og ved andre blokker" data-ru="Проверял столкновения, чтобы фигуры останавливались у стен и других блоков">Checked collisions so pieces stop at the walls and at other blocks</li>
+            <li data-nn="Fjerna fulle rader og talde poeng" data-ru="Удалял заполненные ряды и считал очки">Removed full rows and counted the score</li>
+        </ul>
+      </div>
+    </div>
+    <div class="term">
+      <div class="term-bar"><i></i><i></i><i></i><span>03_what_i_learned.txt</span></div>
+      <div class="term-body">
+        <h2 data-nn="Kva eg lærte" data-ru="Чему я научился">What I learned</h2>
+        <p data-nn="Korleis ei spelløkke verkar, korleis ein lagrar brettet som ein todimensjonal tabell, og korleis ein deler eit stort problem i små funksjonar." data-ru="Как работает игровой цикл, как хранить поле в виде двумерного массива и как разбить большую задачу на маленькие функции.">How a game loop works, how to store the board as a 2D array, and how to split a big problem into small functions.</p>
+      </div>
+    </div>
+    </div>
+    <div class="btns proj-links">
+      <a class="btn" href="https://github.com/sdfjs/tetris">[ code ]</a>
+      <a class="btn alt" href="https://sdfjs.github.io/tetris/">[ live ]</a>
+    </div>
+    <nav class="next" aria-label="Projects">
+      <span></span>
+      <a href="project-sjelsteinen.html">Sjelsteinen: det episke eventyret &rarr;</a>
+    </nav>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span data-nn="[ økt avslutta ] &amp;copy; 2026 Andrii Popov" data-ru="[ сеанс завершён ] &amp;copy; 2026 Andrii Popov">[ session closed ] &copy; 2026 Andrii Popov</span>
+    <a href="https://github.com/sdfjs">github.com/sdfjs</a>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

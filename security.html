@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-nn="Tryggleikslogg — Andrii Popov" data-ru="Журнал безопасности — Andrii Popov">Security log — Andrii Popov</title>
+<meta name="description" content="What Andrii Popov is learning about networks, Linux and IT security." data-nn-content="Kva Andrii Popov lærer om nettverk, Linux og IT-tryggleik." data-ru-content="Что Andrii Popov изучает о сетях, Linux и IT-безопасности.">
+<meta name="theme-color" content="#0a0e0a">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<!-- link preview (Messenger, Teams, email, LinkedIn) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Security log — Andrii Popov">
+<meta property="og:description" content="What Andrii Popov is learning about networks, Linux and IT security.">
+<meta property="og:url" content="https://sdfjs.github.io/security.html">
+<meta property="og:image" content="https://sdfjs.github.io/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/jetbrains-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/security.css">
+</head>
+<body>
+<a class="skip-link" href="#main" data-nn="Hopp til innhaldet" data-ru="Перейти к содержимому">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html">root@andrii:~$</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">~/home</a></li>
+        <li><a href="about.html">~/about</a></li>
+        <li><a href="projects.html">~/projects</a></li>
+        <li><a href="design.html">~/design</a></li>
+        <li><a href="security.html" aria-current="page">~/security</a></li>
+        <li><a href="skills.html">~/skills</a></li>
+        <li><a href="cv.html">~/cv</a></li>
+        <li><a href="contact.html">~/contact</a></li>
+        <li><select class="lang-select" data-lang-select aria-label="Language / Språk / Язык">
+          <option value="en" lang="en" title="English">EN</option>
+          <option value="nn" lang="nn" title="Nynorsk">NN</option>
+          <option value="ru" lang="ru" title="Русский">RU</option>
+        </select></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <section class="page-title" aria-labelledby="t-sec">
+    <p class="prompt"><b>$</b> cd ~/security</p>
+    <h1 id="t-sec" class="cmd">tail -f security.log</h1>
+    <p class="lead" data-nn="Korte notat frå studieloggen min. Eg skriv ned det eg lærer på vegen mot CompTIA Security+, med mine eigne ord." data-ru="Короткие заметки из моего учебного журнала. Я записываю своими словами то, что узнаю на пути к CompTIA Security+.">Short notes from my study log. I write down what I learn on my way to CompTIA Security+, in my own words.</p>
+    <div class="filters" role="group" aria-label="Filter">
+      <button type="button" data-filter="all" aria-pressed="true" data-nn="Alle" data-ru="Все">All</button>
+      <button type="button" data-filter="network" aria-pressed="false" data-nn="Nettverk" data-ru="Сети">Networks</button>
+      <button type="button" data-filter="linux" aria-pressed="false">Linux</button>
+      <button type="button" data-filter="security" aria-pressed="false" data-nn="Tryggleik" data-ru="Безопасность">Security</button>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <ul class="entries" id="filterList">
+      <li data-kind="security">
+        <article class="term entry" id="roadmap">
+          <div class="term-bar"><i></i><i></i><i></i><span>~/security/roadmap.md</span></div>
+          <div class="term-body">
+            <h2 data-nn="Planen min på 12 månader mot Security+" data-ru="Мой план на 12 месяцев до Security+">My 12-month roadmap to Security+</h2>
+            <p class="when"><span data-nn="nov. 2026 · Tryggleik" data-ru="нояб. 2026 · Безопасность">Nov 2026 · Security</span></p>
+            <div data-nn="&lt;p&gt;Eg har delt studieplanen min i steg: korleis ei datamaskin verkar, nettverk, Linux, Windows og Active Directory, programmering, grunnleggjande tryggleik og til slutt val mellom Blue Team og Red Team. Målet er sertifikatet CompTIA Security+, med om lag éin time om dagen: 30 minutt teori og 30 minutt praksis.&lt;/p&gt;" data-ru="&lt;p&gt;Я разбил учебный план на этапы: как устроен компьютер, сети, Linux, Windows и Active Directory, программирование, основы безопасности и в конце выбор между Blue Team и Red Team. Цель — сертификат CompTIA Security+, примерно час в день: 30 минут теории и 30 минут практики.&lt;/p&gt;"><p>I split my study plan into stages: how a computer works, networks, Linux, Windows and Active Directory, programming, security basics, and finally choosing Blue Team or Red Team. The goal is the CompTIA Security+ certificate, with about one hour a day: 30 minutes theory and 30 minutes practice.</p></div>
+            <p class="take" data-nn="&lt;b&gt;Det viktigaste:&lt;/b&gt; Eg øver berre på mine eigne virtuelle maskiner og på treningsplattformer. Å angripe andre sine system utan løyve er ulovleg i Noreg." data-ru="&lt;b&gt;Главное:&lt;/b&gt; я тренируюсь только на своих виртуальных машинах и на учебных платформах. Атаковать чужие системы без разрешения в Норвегии незаконно."><b>Takeaway:</b> I only practise on my own virtual machines and on training platforms. Attacking other people's systems without permission is illegal in Norway.</p>
+          </div>
+        </article>
+      </li>
+      <li data-kind="network">
+        <article class="term entry" id="osi">
+          <div class="term-bar"><i></i><i></i><i></i><span>~/security/osi.md</span></div>
+          <div class="term-body">
+            <h2 data-nn="OSI-modellen: på kva lag er problemet?" data-ru="Модель OSI: на каком уровне проблема?">The OSI model: which layer is the problem on?</h2>
+            <p class="when"><span data-nn="nov. 2026 · Nettverk" data-ru="нояб. 2026 · Сети">Nov 2026 · Networks</span></p>
+            <div data-nn="&lt;p&gt;OSI-modellen skildrar korleis data går gjennom eit nettverk i 7 lag, frå kabelen (1) opp til program som HTTP og DNS (7). Når du sender data, pakkar kvart lag dei inn i sin eigen konvolutt: segment (TCP), pakke (IP), ramme (Ethernet), bitar.&lt;/p&gt;&lt;p&gt;Angrep skjer òg på ulike lag: ARP-spoofing på lag 2, SYN flood på lag 4, phishing på lag 7.&lt;/p&gt;" data-ru="&lt;p&gt;Модель OSI описывает, как данные проходят через сеть, в 7 уровнях: от кабеля (1) до приложений вроде HTTP и DNS (7). Когда ты отправляешь данные, каждый уровень заворачивает их в свой «конверт»: сегмент (TCP), пакет (IP), кадр (Ethernet), биты.&lt;/p&gt;&lt;p&gt;Атаки тоже бывают на разных уровнях: ARP-спуфинг на уровне 2, SYN flood на уровне 4, фишинг на уровне 7.&lt;/p&gt;"><p>The OSI model describes how data travels through a network in 7 layers, from the cable (1) up to applications like HTTP and DNS (7). When you send data, every layer wraps it in its own envelope: segment (TCP), packet (IP), frame (Ethernet), bits.</p><p>Attacks also live on different layers: ARP spoofing on layer 2, SYN flood on layer 4, phishing on layer 7.</p></div>
+            <p class="take" data-nn="&lt;b&gt;Det viktigaste:&lt;/b&gt; Når du veit kva lag det gjeld, finn du rett verktøy, både for å løyse eit problem og for å stoppe eit angrep." data-ru="&lt;b&gt;Главное:&lt;/b&gt; зная уровень, проще найти нужный инструмент — и чтобы починить проблему, и чтобы остановить атаку."><b>Takeaway:</b> Knowing the layer helps you find the right tool, both for fixing a problem and for stopping an attack.</p>
+          </div>
+        </article>
+      </li>
+      <li data-kind="network">
+        <article class="term entry" id="subnets">
+          <div class="term-bar"><i></i><i></i><i></i><span>~/security/subnets.md</span></div>
+          <div class="term-body">
+            <h2 data-nn="Subnetting og kvifor det vernar eit nettverk" data-ru="Подсети и почему они защищают сеть">Subnetting and why it protects a network</h2>
+            <p class="when"><span data-nn="nov. 2026 · Nettverk" data-ru="нояб. 2026 · Сети">Nov 2026 · Networks</span></p>
+            <div data-nn="&lt;p&gt;Ei nettmaske viser kva del av ei IP-adresse som er nettverket, og kva del som er eininga. Talet på vertar er &lt;code&gt;2^(32 − CIDR) − 2&lt;/code&gt;, så eit &lt;code&gt;/26&lt;/code&gt; gir 64 adresser og 62 brukbare vertar.&lt;/p&gt;&lt;pre&gt;192.168.1.64/26 → nettverk .64, vertar .65–.126, broadcast .127&lt;/pre&gt;" data-ru="&lt;p&gt;Маска подсети показывает, какая часть IP-адреса — сеть, а какая — устройство. Число хостов: &lt;code&gt;2^(32 − CIDR) − 2&lt;/code&gt;, так что &lt;code&gt;/26&lt;/code&gt; даёт 64 адреса и 62 рабочих хоста.&lt;/p&gt;&lt;pre&gt;192.168.1.64/26 → сеть .64, хосты .65–.126, broadcast .127&lt;/pre&gt;"><p>A subnet mask shows which part of an IP address is the network and which part is the device. The number of hosts is <code>2^(32 − CIDR) − 2</code>, so a <code>/26</code> gives 64 addresses and 62 usable hosts.</p><pre>192.168.1.64/26 → network .64, hosts .65–.126, broadcast .127</pre></div>
+            <p class="take" data-nn="&lt;b&gt;Det viktigaste:&lt;/b&gt; Segmentering: gjester, kontor og serverar i ulike subnett. Viss eitt blir hacka, er dei andre framleis verna." data-ru="&lt;b&gt;Главное:&lt;/b&gt; сегментация: гости, офис и серверы в разных подсетях. Если взломают одну, остальные останутся защищены."><b>Takeaway:</b> Segmentation: guests, office and servers in different subnets. If one is hacked, the others are still protected.</p>
+          </div>
+        </article>
+      </li>
+      <li data-kind="network">
+        <article class="term entry" id="wireshark">
+          <div class="term-bar"><i></i><i></i><i></i><span>~/security/wireshark.md</span></div>
+          <div class="term-body">
+            <h2 data-nn="Wireshark: å sjå kvar einaste pakke" data-ru="Wireshark: видеть каждый пакет">Wireshark: seeing every packet</h2>
+            <p class="when"><span data-nn="nov. 2026 · Nettverk" data-ru="нояб. 2026 · Сети">Nov 2026 · Networks</span></p>
+            <div data-nn="&lt;p&gt;Wireshark viser kvar pakke som går gjennom eit nettverkskort. Filter gjer det nyttig:&lt;/p&gt;&lt;pre&gt;dns                  berre DNS-oppslag
+tcp.flags.syn == 1   starten på TCP-tilkoplingar
+tls                  HTTPS-trafikk
+icmp                 ping&lt;/pre&gt;&lt;p&gt;Øvingslista mi: finne eit DNS-oppslag og svaret, TCP-handtrykket (SYN, SYN-ACK, ACK) og dei fire DHCP-meldingane når Wi-Fi koplar seg til på nytt.&lt;/p&gt;" data-ru="&lt;p&gt;Wireshark показывает каждый пакет, который проходит через сетевую карту. Полезным его делают фильтры:&lt;/p&gt;&lt;pre&gt;dns                  только DNS-запросы
+tcp.flags.syn == 1   начало TCP-соединений
+tls                  HTTPS-трафик
+icmp                 ping&lt;/pre&gt;&lt;p&gt;Мой список для практики: найти DNS-запрос и ответ, TCP-рукопожатие (SYN, SYN-ACK, ACK) и четыре сообщения DHCP при переподключении Wi-Fi.&lt;/p&gt;"><p>Wireshark shows every packet that goes through a network card. Filters make it useful:</p><pre>dns                  only DNS lookups
+tcp.flags.syn == 1   start of TCP connections
+tls                  HTTPS traffic
+icmp                 ping</pre><p>My practice list: find a DNS lookup and its answer, the TCP handshake (SYN, SYN-ACK, ACK), and the four DHCP messages when Wi-Fi reconnects.</p></div>
+            <p class="take" data-nn="&lt;b&gt;Det viktigaste:&lt;/b&gt; Fang berre din eigen trafikk eller trafikk i din eigen lab. Å fange andre sin trafikk utan løyve er ulovleg." data-ru="&lt;b&gt;Главное:&lt;/b&gt; перехватывай только свой трафик или трафик в своей лаборатории. Перехват чужого трафика без разрешения незаконен."><b>Takeaway:</b> Only capture your own traffic or traffic in your own lab. Capturing other people's traffic without permission is illegal.</p>
+          </div>
+        </article>
+      </li>
+      <li data-kind="linux">
+        <article class="term entry" id="linux-perms">
+          <div class="term-bar"><i></i><i></i><i></i><span>~/security/linux-perms.md</span></div>
+          <div class="term-body">
+            <h2 data-nn="Linux-rettar i tal" data-ru="Права в Linux в цифрах">Linux permissions in numbers</h2>
+            <p class="when"><span data-nn="nov. 2026 · Linux" data-ru="нояб. 2026 · Linux">Nov 2026 · Linux</span></p>
+            <div data-nn="&lt;p&gt;Kvar fil har rettar for eigaren, gruppa og alle andre: lese (4), skrive (2) og køyre (1). Legg dei saman:&lt;/p&gt;&lt;pre&gt;chmod 750 script.sh    rwx r-x ---
+chmod 600 secret.txt   berre eigaren kan lese og skrive&lt;/pre&gt;" data-ru="&lt;p&gt;У каждого файла есть права для владельца, группы и всех остальных: чтение (4), запись (2) и выполнение (1). Их складывают:&lt;/p&gt;&lt;pre&gt;chmod 750 script.sh    rwx r-x ---
+chmod 600 secret.txt   читать и писать может только владелец&lt;/pre&gt;"><p>Every file has rights for the owner, the group and everyone else: read (4), write (2) and execute (1). Add them up:</p><pre>chmod 750 script.sh    rwx r-x ---
+chmod 600 secret.txt   only the owner can read and write</pre></div>
+            <p class="take" data-nn="&lt;b&gt;Det viktigaste:&lt;/b&gt; &lt;code&gt;chmod 777&lt;/code&gt; er ein dårleg idé, og SUID-filer er eit vanleg mål for å auke rettar. Bruk &lt;code&gt;sudo&lt;/code&gt; til éin kommando i staden for å jobbe som root." data-ru="&lt;b&gt;Главное:&lt;/b&gt; &lt;code&gt;chmod 777&lt;/code&gt; — плохая идея, а файлы с SUID — частая цель для повышения привилегий. Используй &lt;code&gt;sudo&lt;/code&gt; для одной команды вместо работы под root."><b>Takeaway:</b> <code>chmod 777</code> is a bad idea, and SUID files are a common target for privilege escalation. Use <code>sudo</code> for one command instead of working as root.</p>
+          </div>
+        </article>
+      </li>
+      <li data-kind="linux">
+        <article class="term entry" id="ssh">
+          <div class="term-bar"><i></i><i></i><i></i><span>~/security/ssh.md</span></div>
+          <div class="term-body">
+            <h2 data-nn="SSH-nøklar i staden for passord" data-ru="SSH-ключи вместо паролей">SSH keys instead of passwords</h2>
+            <p class="when"><span data-nn="nov. 2026 · Linux" data-ru="нояб. 2026 · Linux">Nov 2026 · Linux</span></p>
+            <div data-nn="&lt;p&gt;SSH er ei kryptert tilkopling til terminalen på ei anna datamaskin, på port 22. Å logge inn med eit nøkkelpar er tryggare enn passord:&lt;/p&gt;&lt;pre&gt;ssh-keygen -t ed25519
+ssh-copy-id andrii@192.168.56.10&lt;/pre&gt;&lt;p&gt;Den private nøkkelen blir hjå meg, den offentlege nøkkelen blir lagd på serveren.&lt;/p&gt;" data-ru="&lt;p&gt;SSH — это зашифрованное подключение к терминалу другого компьютера через порт 22. Входить по паре ключей безопаснее, чем по паролю:&lt;/p&gt;&lt;pre&gt;ssh-keygen -t ed25519
+ssh-copy-id andrii@192.168.56.10&lt;/pre&gt;&lt;p&gt;Приватный ключ остаётся у меня, публичный кладётся на сервер.&lt;/p&gt;"><p>SSH is an encrypted connection to another computer's terminal on port 22. Logging in with a key pair is safer than a password:</p><pre>ssh-keygen -t ed25519
+ssh-copy-id andrii@192.168.56.10</pre><p>The private key stays with me, the public key goes on the server.</p></div>
+            <p class="take" data-nn="&lt;b&gt;Det viktigaste:&lt;/b&gt; Gjer serveren sikrare: &lt;code&gt;PermitRootLogin no&lt;/code&gt;, &lt;code&gt;PasswordAuthentication no&lt;/code&gt;, og fail2ban for å blokkere IP-ar etter mislukka forsøk." data-ru="&lt;b&gt;Главное:&lt;/b&gt; защити сервер: &lt;code&gt;PermitRootLogin no&lt;/code&gt;, &lt;code&gt;PasswordAuthentication no&lt;/code&gt; и fail2ban, чтобы блокировать IP после неудачных попыток."><b>Takeaway:</b> Harden the server: <code>PermitRootLogin no</code>, <code>PasswordAuthentication no</code>, and fail2ban to block IPs after failed attempts.</p>
+          </div>
+        </article>
+      </li>
+      <li data-kind="security">
+        <article class="term entry" id="passwords">
+          <div class="term-bar"><i></i><i></i><i></i><span>~/security/passwords.md</span></div>
+          <div class="term-body">
+            <h2 data-nn="Passord og tofaktor" data-ru="Пароли и 2FA">Passwords and 2FA</h2>
+            <p class="when"><span data-nn="nov. 2026 · Tryggleik" data-ru="нояб. 2026 · Безопасность">Nov 2026 · Security</span></p>
+            <div data-nn="&lt;p&gt;Eit godt passord er langt (minst 12–16 teikn), ei setning er lettare å hugse, og kvar nettstad får sitt eige. Ein passordhandsamar som Bitwarden hugsar dei for deg. Passord blir knekte med brute force, ordlisteangrep, lekkasjar frå andre nettstader og phishing.&lt;/p&gt;" data-ru="&lt;p&gt;Хороший пароль длинный (минимум 12–16 символов), фразу легче запомнить, и для каждого сайта нужен свой. Менеджер паролей вроде Bitwarden запоминает их за тебя. Пароли взламывают перебором, атаками по словарю, через утечки с других сайтов и фишингом.&lt;/p&gt;"><p>A good password is long (at least 12–16 characters), a phrase is easier to remember, and every site gets its own. A password manager like Bitwarden remembers them for you. Passwords are cracked by brute force, dictionary attacks, leaks from other sites and phishing.</p></div>
+            <p class="take" data-nn="&lt;b&gt;Det viktigaste:&lt;/b&gt; Slå på tofaktorautentisering. Sjølv om nokon stel passordet, kjem dei ikkje inn utan den andre faktoren." data-ru="&lt;b&gt;Главное:&lt;/b&gt; включи 2FA. Даже если кто-то украдёт пароль, без второго фактора он не войдёт."><b>Takeaway:</b> Turn on 2FA. Even if someone steals the password, they cannot log in without the second factor.</p>
+          </div>
+        </article>
+      </li>
+      <li data-kind="security">
+        <article class="term entry" id="phishing">
+          <div class="term-bar"><i></i><i></i><i></i><span>~/security/phishing.md</span></div>
+          <div class="term-body">
+            <h2 data-nn="Phishing i Noreg" data-ru="Фишинг в Норвегии">Phishing in Norway</h2>
+            <p class="when"><span data-nn="nov. 2026 · Tryggleik" data-ru="нояб. 2026 · Безопасность">Nov 2026 · Security</span></p>
+            <div data-nn="&lt;p&gt;Phishing lurer folk til å gi frå seg passord eller kortinformasjon. Typiske norske døme: «Posten: betal for pakken din», «NAV / Skatteetaten: du har pengar til gode», «DNB: stadfest kontoen din».&lt;/p&gt;&lt;p&gt;Teikn: hastverk, ei rar avsendaradresse, ei lenkje som går ein annan stad, liknande domene som &lt;code&gt;dnb-login.net&lt;/code&gt;.&lt;/p&gt;" data-ru="&lt;p&gt;Фишинг обманом заставляет людей отдать пароли или данные карты. Типичные норвежские примеры: «Posten: оплатите посылку», «NAV / Skatteetaten: вам положен возврат», «DNB: подтвердите аккаунт».&lt;/p&gt;&lt;p&gt;Признаки: спешка, странный адрес отправителя, ссылка ведёт не туда, похожие домены вроде &lt;code&gt;dnb-login.net&lt;/code&gt;.&lt;/p&gt;"><p>Phishing tricks people into giving away passwords or card details. Typical Norwegian examples: "Posten: pay for your parcel", "NAV / Skatteetaten: you have a refund", "DNB: confirm your account".</p><p>Signs: urgency, a strange sender address, a link that goes somewhere else, look-alike domains like <code>dnb-login.net</code>.</p></div>
+            <p class="take" data-nn="&lt;b&gt;Det viktigaste:&lt;/b&gt; Aldri trykk på lenkja: gå til nettstaden sjølv. Meld frå om phishing til banken din eller via nettvett.no." data-ru="&lt;b&gt;Главное:&lt;/b&gt; никогда не нажимай на ссылку — заходи на сайт сам. Сообщай о фишинге в свой банк или через nettvett.no."><b>Takeaway:</b> Never click the link: go to the site yourself. Report phishing to your bank or through nettvett.no.</p>
+          </div>
+        </article>
+      </li>
+      <li data-kind="security">
+        <article class="term entry" id="crypto">
+          <div class="term-bar"><i></i><i></i><i></i><span>~/security/crypto.md</span></div>
+          <div class="term-body">
+            <h2 data-nn="Kryptering og hashing" data-ru="Шифрование и хеширование">Encryption vs. hashing</h2>
+            <p class="when"><span data-nn="nov. 2026 · Tryggleik" data-ru="нояб. 2026 · Безопасность">Nov 2026 · Security</span></p>
+            <div data-nn="&lt;p&gt;Kryptering kan reverserast med ein nøkkel. Symmetrisk (AES) brukar éin nøkkel, asymmetrisk (RSA, ECC) brukar ein offentleg og ein privat nøkkel. HTTPS brukar begge: asymmetrisk for å bli einige om ein nøkkel, symmetrisk for sjølve dataa.&lt;/p&gt;&lt;p&gt;Ein hash kan ikkje reverserast. Ei lita endring gir ein heilt annan hash. SHA-256 er greitt, MD5 og SHA-1 er utdaterte.&lt;/p&gt;" data-ru="&lt;p&gt;Шифрование можно отменить с помощью ключа. Симметричное (AES) использует один ключ, асимметричное (RSA, ECC) — публичный и приватный. HTTPS использует оба: асимметричное, чтобы договориться о ключе, и симметричное для самих данных.&lt;/p&gt;&lt;p&gt;Хеш нельзя обратить. Маленькое изменение даёт совсем другой хеш. SHA-256 подходит, MD5 и SHA-1 устарели.&lt;/p&gt;"><p>Encryption can be reversed with a key. Symmetric (AES) uses one key, asymmetric (RSA, ECC) uses a public and a private key. HTTPS uses both: asymmetric to agree on a key, symmetric for the data.</p><p>A hash cannot be reversed. One small change gives a completely different hash. SHA-256 is fine, MD5 and SHA-1 are outdated.</p></div>
+            <p class="take" data-nn="&lt;b&gt;Det viktigaste:&lt;/b&gt; Passord skal lagrast som ein hash med salt, aldri som rein tekst." data-ru="&lt;b&gt;Главное:&lt;/b&gt; пароли нужно хранить как хеш с солью, никогда открытым текстом."><b>Takeaway:</b> Passwords should be stored as a hash with a salt, never as plain text.</p>
+          </div>
+        </article>
+      </li>
+    </ul>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span data-nn="[ økt avslutta ] &amp;copy; 2026 Andrii Popov" data-ru="[ сеанс завершён ] &amp;copy; 2026 Andrii Popov">[ session closed ] &copy; 2026 Andrii Popov</span>
+    <a href="https://github.com/sdfjs">github.com/sdfjs</a>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

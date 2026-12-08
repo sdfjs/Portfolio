@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-nn="Design — Andrii Popov" data-ru="Дизайн — Andrii Popov">Design — Andrii Popov</title>
+<meta name="description" content="Graphic design by Andrii Popov: book cover, poster, branding and a photo calendar." data-nn-content="Grafisk design av Andrii Popov: bokomslag, plakat, grafisk profil og fotokalender." data-ru-content="Графический дизайн Andrii Popov: обложка книги, плакат, фирменный стиль и фотокалендарь.">
+<meta name="theme-color" content="#0a0e0a">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<!-- link preview (Messenger, Teams, email, LinkedIn) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Design — Andrii Popov">
+<meta property="og:description" content="Graphic design by Andrii Popov: book cover, poster, branding and a photo calendar.">
+<meta property="og:url" content="https://sdfjs.github.io/design.html">
+<meta property="og:image" content="https://sdfjs.github.io/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/jetbrains-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/design.css">
+</head>
+<body>
+<a class="skip-link" href="#main" data-nn="Hopp til innhaldet" data-ru="Перейти к содержимому">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html">root@andrii:~$</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">~/home</a></li>
+        <li><a href="about.html">~/about</a></li>
+        <li><a href="projects.html">~/projects</a></li>
+        <li><a href="design.html" aria-current="page">~/design</a></li>
+        <li><a href="security.html">~/security</a></li>
+        <li><a href="skills.html">~/skills</a></li>
+        <li><a href="cv.html">~/cv</a></li>
+        <li><a href="contact.html">~/contact</a></li>
+        <li><select class="lang-select" data-lang-select aria-label="Language / Språk / Язык">
+          <option value="en" lang="en" title="English">EN</option>
+          <option value="nn" lang="nn" title="Nynorsk">NN</option>
+          <option value="ru" lang="ru" title="Русский">RU</option>
+        </select></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <section class="page-title" aria-labelledby="t-design">
+    <p class="prompt"><b>$</b> cd ~/design</p>
+    <h1 id="t-design" class="cmd">ls ./design</h1>
+    <p class="lead" data-nn="Grafisk design frå IMA, laga i Photoshop, Illustrator og InDesign. Vel kategori, sorter arbeida, og klikk på eit bilete for å sjå det stort." data-ru="Графический дизайн с IMA, сделанный в Photoshop, Illustrator и InDesign. Выбери категорию, отсортируй работы и нажми на картинку, чтобы увеличить её.">Graphic design from IMA, made in Photoshop, Illustrator and InDesign. Choose a category, sort the works, and click a picture to see it large.</p>
+    <div class="controls">
+      <div class="filters" role="group" aria-label="Category">
+        <button type="button" data-cat="all" aria-pressed="true" data-nn="Alle" data-ru="Все">All</button>
+        <button type="button" data-cat="print" aria-pressed="false" data-nn="Trykk" data-ru="Печать">Print</button>
+        <button type="button" data-cat="branding" aria-pressed="false" data-nn="Profil" data-ru="Айдентика">Branding</button>
+        <button type="button" data-cat="poster" aria-pressed="false" data-nn="Plakat" data-ru="Плакат">Poster</button>
+        <button type="button" data-cat="photo" aria-pressed="false" data-nn="Foto" data-ru="Фото">Photo</button>
+      </div>
+      <div class="sort">
+        <label for="sortSelect" data-nn="Sorter etter" data-ru="Сортировать">Sort by</label>
+        <select id="sortSelect">
+          <option value="newest" data-nn="Nyaste først" data-ru="Сначала новые">Newest first</option>
+          <option value="oldest" data-nn="Eldste først" data-ru="Сначала старые">Oldest first</option>
+          <option value="az" data-nn="Namn A–Å" data-ru="Название А–Я">Name A–Z</option>
+          <option value="tool" data-nn="Program" data-ru="Программа">Program</option>
+        </select>
+      </div>
+    </div>
+    <p class="count" id="designCount" aria-live="polite"></p>
+    <ul class="gallery" id="designList">
+      <li data-cats="print" data-date="2026-11-23" data-title="Tenet" data-tool="Illustrator">
+        <article class="term work">
+          <div class="term-bar"><i></i><i></i><i></i><span>~/design/tenet</span></div>
+          <div class="term-body">
+            <button class="open" type="button" data-images="img/design/tenet.jpg" aria-label="Open Tenet large" data-nn-aria="Opne Tenet stort" data-ru-aria="Открыть Tenet крупно">
+              <img src="img/design/tenet-thumb.jpg" alt="Book cover for Tenet with front, spine, back and flaps in blue and red" data-nn-alt="Bokomslag for Tenet med framside, rygg, bakside og klaffar i blått og raudt" data-ru-alt="Обложка книги Tenet с лицевой стороной, корешком, задней стороной и клапанами в синем и красном" width="800" height="395" loading="lazy">
+            </button>
+            <h2>Tenet</h2>
+            <p class="meta"><span data-nn="Bokomslag" data-ru="Обложка книги">Book cover</span> · Illustrator · <span data-nn="nov. 2026" data-ru="нояб. 2026">Nov 2026</span></p>
+            <p data-nn="Eit nytt bokomslag for filmen Tenet (2020): framside, bakside, rygg og klaffar. Blått og raudt viser tida som går framover og bakover." data-ru="Новая обложка книги для фильма «Довод» (Tenet, 2020): лицевая сторона, задняя, корешок и клапаны. Синий и красный показывают время, которое идёт вперёд и назад.">A new book cover for the film Tenet (2020): front, back, spine and flaps. Blue and red show time going forwards and backwards.</p>
+            <ul class="tags"><li data-nn="Trykk" data-ru="Печать">Print</li></ul>
+          </div>
+        </article>
+      </li>
+      <li data-cats="branding" data-date="2026-11-12" data-title="Kaffekjellaren" data-tool="Photoshop">
+        <article class="term work">
+          <div class="term-bar"><i></i><i></i><i></i><span>~/design/kaffekjellaren</span></div>
+          <div class="term-body">
+            <button class="open" type="button" data-images="img/design/kaffekjellaren-moodboard.jpg" aria-label="Open Kaffekjellaren large" data-nn-aria="Opne Kaffekjellaren stort" data-ru-aria="Открыть Kaffekjellaren крупно">
+              <img src="img/design/kaffekjellaren-moodboard-thumb.jpg" alt="Moodboard for Kaffekjellaren with coffee, brass, an old ship and a compass logo" data-nn-alt="Moodboard for Kaffekjellaren med kaffi, messing, eit gammalt skip og ein kompass-logo" data-ru-alt="Мудборд Kaffekjellaren с кофе, латунью, старым кораблём и логотипом-компасом" width="566" height="800" loading="lazy">
+            </button>
+            <h2>Kaffekjellaren</h2>
+            <p class="meta"><span data-nn="Moodboard, grafisk profil" data-ru="Мудборд, фирменный стиль">Moodboard, graphic profile</span> · Photoshop · <span data-nn="nov. 2026" data-ru="нояб. 2026">Nov 2026</span></p>
+            <p data-nn="Moodboard for den grafiske profilen til Kaffekjellaren, ein tenkt kaffibar på Nattrutekaien på Stord: varme brunfargar, messing og havet." data-ru="Мудборд для фирменного стиля Kaffekjellaren — придуманной кофейни на Nattrutekaien в Стуре: тёплые коричневые тона, латунь и море.">Moodboard for the graphic profile of Kaffekjellaren, a made-up coffee bar at Nattrutekaien in Stord: warm browns, brass and the sea.</p>
+            <ul class="tags"><li data-nn="Profil" data-ru="Айдентика">Branding</li></ul>
+          </div>
+        </article>
+      </li>
+      <li data-cats="poster" data-date="2026-09-07" data-title="Oransje" data-tool="Photoshop">
+        <article class="term work">
+          <div class="term-bar"><i></i><i></i><i></i><span>~/design/oransje</span></div>
+          <div class="term-body">
+            <button class="open" type="button" data-images="img/design/oransje.jpg" aria-label="Open Oransje large" data-nn-aria="Opne Oransje stort" data-ru-aria="Открыть Oransje крупно">
+              <img src="img/design/oransje-thumb.jpg" alt="Orange and black A3 poster about the colour orange" data-nn-alt="Oransje og svart A3-plakat om fargen oransje" data-ru-alt="Оранжево-чёрный плакат A3 об оранжевом цвете" width="566" height="800" loading="lazy">
+            </button>
+            <h2>Oransje</h2>
+            <p class="meta"><span data-nn="Plakat" data-ru="Плакат">Poster</span> · Photoshop · <span data-nn="sep. 2026" data-ru="сент. 2026">Sep 2026</span></p>
+            <p data-nn="A3-plakat om fargen oransje for ungdom: kva han tyder, korleis merkevarer brukar han, og kvifor han gir energi." data-ru="Плакат A3 об оранжевом цвете для молодёжи: что он означает, как его используют бренды и почему он даёт энергию.">A3 poster about the colour orange for young people: what it means, how brands use it, and why it gives energy.</p>
+            <ul class="tags"><li data-nn="Plakat" data-ru="Плакат">Poster</li></ul>
+          </div>
+        </article>
+      </li>
+      <li data-cats="branding print" data-date="2026-09-17" data-title="Skjold Security" data-tool="InDesign">
+        <article class="term work">
+          <div class="term-bar"><i></i><i></i><i></i><span>~/design/visittkort</span></div>
+          <div class="term-body">
+            <button class="open" type="button" data-images="img/design/visittkort-front.jpg,img/design/visittkort-back.jpg" aria-label="Open Skjold Security large" data-nn-aria="Opne Skjold Security stort" data-ru-aria="Открыть Skjold Security крупно">
+              <img src="img/design/visittkort-front-thumb.jpg" alt="Dark blue business card with an AP shield logo" data-nn-alt="Mørkeblått visittkort med AP-skjoldlogo" data-ru-alt="Тёмно-синяя визитка с логотипом-щитом AP" width="800" height="537" loading="lazy"><span class="pages">2 p.</span>
+            </button>
+            <h2>Skjold Security</h2>
+            <p class="meta"><span data-nn="Visittkort" data-ru="Визитка">Business card</span> · InDesign · <span data-nn="sep. 2026" data-ru="сент. 2026">Sep 2026</span></p>
+            <p data-nn="Visittkort for eit tenkt vaktselskap, framside og bakside, med min eigen AP-skjoldlogo." data-ru="Визитка для придуманной охранной компании, лицевая и обратная сторона, с моим логотипом-щитом AP.">Business card for a made-up security company, front and back, with my own AP shield logo.</p>
+            <ul class="tags"><li data-nn="Profil" data-ru="Айдентика">Branding</li><li data-nn="Trykk" data-ru="Печать">Print</li></ul>
+          </div>
+        </article>
+      </li>
+      <li data-cats="photo print" data-date="2026-11-27" data-title="Kalender 2027: Livet på skulen" data-tool="InDesign">
+        <article class="term work">
+          <div class="term-bar"><i></i><i></i><i></i><span>~/design/kalender</span></div>
+          <div class="term-body">
+            <button class="open" type="button" data-images="img/design/kalender-01.jpg,img/design/kalender-02.jpg,img/design/kalender-03.jpg,img/design/kalender-04.jpg,img/design/kalender-05.jpg,img/design/kalender-06.jpg,img/design/kalender-07.jpg,img/design/kalender-08.jpg,img/design/kalender-09.jpg,img/design/kalender-10.jpg,img/design/kalender-11.jpg,img/design/kalender-12.jpg,img/design/kalender-13.jpg" aria-label="Open Kalender 2027: Livet på skulen large" data-nn-aria="Opne Kalender 2027: Livet på skulen stort" data-ru-aria="Открыть Kalender 2027: Livet på skulen крупно">
+              <img src="img/design/kalender-01-thumb.jpg" alt="Photo calendar 2027 about school life" data-nn-alt="Fotokalender 2027 om livet på skulen" data-ru-alt="Фотокалендарь 2027 о школьной жизни" width="566" height="800" loading="lazy"><span class="pages">13 p.</span>
+            </button>
+            <h2>Kalender 2027: Livet på skulen</h2>
+            <p class="meta"><span data-nn="Fotokalender, 13 sider" data-ru="Фотокалендарь, 13 страниц">Photo calendar, 13 pages</span> · InDesign · <span data-nn="nov. 2026" data-ru="нояб. 2026">Nov 2026</span></p>
+            <p data-nn="Fotokalender for 2027 om livet på skulen. Eg tok alle bileta sjølv med manuelle kamerainnstillingar." data-ru="Фотокалендарь на 2027 год о школьной жизни. Все фотографии я снял сам с ручными настройками камеры.">Photo calendar for 2027 about school life. I took all the photos myself with manual camera settings.</p>
+            <ul class="tags"><li data-nn="Foto" data-ru="Фото">Photo</li><li data-nn="Trykk" data-ru="Печать">Print</li></ul>
+          </div>
+        </article>
+      </li>
+    </ul>
+
+    <dialog class="lightbox" id="lightbox" aria-labelledby="lbTitle">
+      <div class="lb-bar">
+        <span class="lb-title" id="lbTitle"></span>
+        <button class="lb-btn" id="lbClose" type="button" data-nn="[ lukk ]" data-ru="[ закрыть ]">[ close ]</button>
+      </div>
+      <div class="lb-stage"><img id="lbImg" src="img/design/tenet-thumb.jpg" alt=""></div>
+      <div class="lb-foot">
+        <button class="lb-btn" id="lbPrev" type="button" aria-label="Previous page" data-nn-aria="Førre side" data-ru-aria="Предыдущая страница">&larr;</button>
+        <span id="lbPos"></span>
+        <button class="lb-btn" id="lbNext" type="button" aria-label="Next page" data-nn-aria="Neste side" data-ru-aria="Следующая страница">&rarr;</button>
+      </div>
+    </dialog>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span data-nn="[ økt avslutta ] &amp;copy; 2026 Andrii Popov" data-ru="[ сеанс завершён ] &amp;copy; 2026 Andrii Popov">[ session closed ] &copy; 2026 Andrii Popov</span>
+    <a href="https://github.com/sdfjs">github.com/sdfjs</a>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+<script src="js/design.js" defer></script>
+</body>
+</html>
