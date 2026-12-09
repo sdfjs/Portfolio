@@ -1,0 +1,46 @@
+/* =========================================================
+   design.css — only for design.html (design works gallery)
+   ========================================================= */
+
+/* controls: filter buttons + sort menu */
+.controls{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px;margin:0 0 8px}
+.controls .filters{margin:0}
+.sort{display:flex;flex-direction:column;gap:4px}
+.sort label{color:var(--green);font-size:.9rem}
+.sort select{font:inherit;color:var(--heading);background:#060906;border:1px solid var(--line);padding:8px 12px;min-height:44px;cursor:pointer}
+.sort select:focus{border-color:var(--green);outline:none;box-shadow:0 0 0 2px rgba(57,255,20,.25)}
+.controls + .count{margin-top:12px}
+
+/* the gallery grid */
+.gallery{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.gallery li[hidden]{display:none}
+.work{height:100%;display:flex;flex-direction:column;margin:0}
+.work .term-body{flex:1;display:flex;flex-direction:column;padding:14px}
+.work h2{font-size:1.05rem;margin:12px 0 4px}
+.work .meta{color:var(--cyan);font-size:.85rem;margin:0 0 8px}
+.work p{font-size:.92rem}
+.work .tags{margin:auto 0 0}
+
+/* the picture is a button that opens the large view */
+.open{display:block;width:100%;padding:0;border:1px solid var(--line);background:#050705;cursor:zoom-in;position:relative;overflow:hidden}
+.open img{display:block;width:100%;height:220px;object-fit:cover;object-position:top;transition:transform .3s ease}
+.open:hover img,.open:focus-visible img{transform:scale(1.04)}
+.open .pages{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.75);color:var(--green);font-size:.8rem;padding:2px 8px}
+
+/* lightbox (native <dialog>) */
+.lightbox{width:min(1200px,96vw);max-height:94vh;padding:0;border:1px solid var(--green-dim);background:var(--bg);color:var(--text)}
+.lightbox::backdrop{background:rgba(0,0,0,.85)}
+.lb-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 12px;border-bottom:1px solid var(--line)}
+.lb-title{color:var(--green);font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lb-btn{background:transparent;border:1px solid var(--green-dim);color:var(--green);min-width:44px;min-height:44px;padding:4px 12px}
+.lb-btn:hover{background:var(--green);color:#000}
+.lb-btn:disabled{opacity:.3;cursor:default;background:transparent;color:var(--green)}
+.lb-stage{display:grid;place-items:center;padding:12px;max-height:calc(94vh - 130px);overflow:auto}
+.lb-stage img{display:block;max-width:100%;max-height:calc(94vh - 160px);height:auto;width:auto}
+.lb-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 12px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+
+@media (max-width:640px){
+  .controls{flex-direction:column;align-items:stretch}
+  .open img{height:200px}
+}
+main.wrap{max-width:1120px}   /* wider page so the gallery gets more room */

@@ -1,0 +1,29 @@
+/* =========================================================
+   contact.css — only for contact.html
+   ========================================================= */
+.ping{margin:0 0 16px;white-space:pre-wrap;font-family:inherit}
+.ping .g{color:var(--green)}
+
+.info{display:grid;grid-template-columns:7em 1fr;gap:8px 16px;margin:0}
+.info dt{color:var(--muted)}
+.info dd{margin:0;word-break:break-word}
+.copy{margin-left:10px;background:transparent;border:1px solid var(--green-dim);color:var(--green);padding:2px 10px;min-height:32px}
+.copy:hover{background:var(--green);color:#000}
+.copied{color:var(--amber);margin-left:8px}
+
+/* contact form */
+.form{display:grid;gap:16px;max-width:560px}
+.field{display:grid;gap:6px}
+.field label{color:var(--green)}
+.field input,.field textarea{font:inherit;color:var(--heading);background:#060906;border:1px solid var(--line);padding:10px 12px;min-height:44px}
+.field textarea{min-height:130px;resize:vertical}
+.field input:focus,.field textarea:focus{border-color:var(--green);outline:none;box-shadow:0 0 0 2px rgba(57,255,20,.25)}
+.field .help{color:var(--muted);font-size:.85rem}
+.field .error{color:var(--red);font-size:.9rem;min-height:1.2em}
+.field.invalid input,.field.invalid textarea{border-color:var(--red)}
+.form-status{color:var(--green);min-height:1.4em}
+
+@media (max-width:640px){
+  .info{grid-template-columns:1fr;gap:0}
+  .info dd{margin-bottom:10px}
+}

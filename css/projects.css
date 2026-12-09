@@ -1,0 +1,20 @@
+/* =========================================================
+   projects.css — only for projects.html
+   ========================================================= */
+
+
+/* two project cards per row */
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:18px;list-style:none;margin:0;padding:0}
+.projects .term{margin:0;height:100%;display:flex;flex-direction:column;transition:border-color .2s,box-shadow .2s}
+.projects .term:hover{border-color:var(--green-dim);box-shadow:0 0 24px rgba(57,255,20,.12)}
+.projects .term-body{flex:1;display:flex;flex-direction:column}
+.projects h2{font-size:1.1rem;margin-bottom:4px}
+.kind{color:var(--cyan);font-size:.9rem;margin-bottom:10px}
+.plinks{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px 18px}
+.plinks a{text-decoration:none}
+.plinks a:hover{text-decoration:underline}
+.projects li[hidden]{display:none}
+
+@media (max-width:760px){
+  .projects{grid-template-columns:1fr}
+}

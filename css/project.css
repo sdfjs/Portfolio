@@ -1,0 +1,22 @@
+/* =========================================================
+   project.css — for the four project pages (project-*.html)
+   ========================================================= */
+.crumb{color:var(--muted);margin:0 0 8px}
+.crumb a{color:var(--muted)}
+.crumb a:hover{color:var(--green)}
+.case{display:grid;gap:18px}
+.case h2{font-size:1.05rem;color:var(--green);margin:0 0 10px}
+.case ul{margin:0;padding-left:1.2em}
+.case li{margin:4px 0}
+.case li::marker{color:var(--green)}
+.meta{display:grid;grid-template-columns:9em 1fr;gap:6px 16px;margin:0}
+.meta dt{color:var(--muted)}
+.meta dd{margin:0}
+.next{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:28px}
+/* place for screenshots later: <figure class="shot"><img ...><figcaption>...</figcaption></figure> */
+.shot{margin:0;border:1px solid var(--line)}
+.shot img{display:block;width:100%;height:auto}
+.shot figcaption{padding:8px 12px;color:var(--muted);font-size:.85rem}
+@media (max-width:640px){ .meta{grid-template-columns:1fr;gap:0} .meta dd{margin-bottom:8px} }
+.case .proj-title{color:var(--heading);font-size:1.4rem}
+.proj-links{margin-top:22px}

@@ -1,0 +1,21 @@
+/* =========================================================
+   skills.css — only for skills.html
+   ========================================================= */
+
+/* each skill: name, bar of blocks, percent */
+.skill-list{list-style:none;margin:0;padding:0}
+.skill{display:grid;grid-template-columns:minmax(10em,16em) 1fr auto;gap:12px;padding:6px 0;align-items:center}
+.skill .b{color:var(--green);white-space:pre;overflow:hidden}
+.skill .p{color:var(--muted);min-width:4ch;text-align:right}
+.legend{color:var(--muted);font-size:.9rem;margin-top:10px}
+
+/* ethics / mindset */
+.manifesto{list-style:none;margin:0;padding:0}
+.manifesto li{padding:5px 0}
+.manifesto li::before{content:"$ ";color:var(--green)}
+.whitehat{margin:16px 0 0;padding:12px 14px;border-left:3px solid var(--cyan);background:rgba(0,229,255,.06);color:#dffaff}
+
+@media (max-width:640px){
+  .skill{grid-template-columns:1fr auto}
+  .skill .b{grid-column:1 / -1;grid-row:2}
+}
